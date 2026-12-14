@@ -4,6 +4,7 @@
   id: Chloris
   mapName: 'Chloris'
   mapPath: /Maps/_Goobstation/chloris.yml
+  randomRotation: false
   minPlayers: 80
   stations:
     Chloris:

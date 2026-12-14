@@ -4,6 +4,7 @@
   id: Cog
   mapName: 'Cog'
   mapPath: /Maps/_Goobstation/cog.yml
+  randomRotation: false
   minPlayers: 40
   stations:
     Cog:

@@ -2,6 +2,7 @@
   id: Silly
   mapName: 'Silly'
   mapPath: /Maps/_Arcane/silly.yml
+  randomRotation: false
   minPlayers: 0
   maxPlayers: 20
   stations:

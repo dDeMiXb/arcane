@@ -4,6 +4,7 @@
   id: Serpentcrest
   mapName: 'Serpentcrest'
   mapPath: /Maps/_Goobstation/serpentcrest.yml
+  randomRotation: false
   minPlayers: 30 # Arcane-Edit 50 > 30
   stations:
     Serpentcrest:

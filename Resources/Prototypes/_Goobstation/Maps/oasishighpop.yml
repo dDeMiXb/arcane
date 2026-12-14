@@ -4,6 +4,7 @@
   id: OasisHighPop
   mapName: 'Oasis'
   mapPath: /Maps/_Arcane/oasis.yml # Arcane-Edit
+  randomRotation: false
   minPlayers: 85
   stations:
     Oasis:

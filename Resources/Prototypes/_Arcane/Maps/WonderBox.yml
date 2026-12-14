@@ -2,6 +2,7 @@
   id: WonderBox
   mapName: 'WonderBox Station'
   mapPath: /Maps/_Arcane/WonderBox.yml
+  randomRotation: false
   minPlayers: 40
   stations:
     WonderBoxStation:

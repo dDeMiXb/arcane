@@ -2,6 +2,7 @@
   id: Avrite
   mapName: 'Avrite'
   mapPath: /Maps/_Arcane/avrite.yml
+  randomRotation: false
   minPlayers: 50
   stations:
     Avrite:

@@ -4,6 +4,7 @@
   id: Barratry
   mapName: 'Barratry'
   mapPath: /Maps/_Goobstation/barratry.yml
+  randomRotation: false
   minPlayers: 30
   maxPlayers: 60
   stations:

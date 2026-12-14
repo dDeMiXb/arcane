@@ -4,6 +4,7 @@
   id: OriginHighPop
   mapName: 'Origin'
   mapPath: /Maps/_Goobstation/origin.yml
+  randomRotation: false
   minPlayers: 85
   stations:
     Origin:

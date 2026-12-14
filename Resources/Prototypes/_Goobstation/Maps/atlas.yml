@@ -4,6 +4,7 @@
   id: Atlas
   mapName: Atlas
   mapPath: /Maps/_Goobstation/atlas.yml
+  randomRotation: false
   minPlayers: 0
   maxPlayers: 20
   stations:

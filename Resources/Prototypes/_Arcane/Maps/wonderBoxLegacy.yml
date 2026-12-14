@@ -2,6 +2,7 @@
   id: WonderBoxLegacy
   mapName: 'Legacy WonderBox Station'
   mapPath: /Maps/_Arcane/WonderBoxLegacy.yml
+  randomRotation: false
   minPlayers: 0
   stations:
     WonderBoxStation:

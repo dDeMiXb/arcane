@@ -4,6 +4,7 @@
   id: Leonid
   mapName: 'Leonid Station'
   mapPath: /Maps/_Goobstation/leonid.yml
+  randomRotation: false
   minPlayers: 50
   stations:
     Leonid:

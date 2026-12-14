@@ -4,6 +4,7 @@
   id: Kettle
   mapName: 'Kettle'
   mapPath: /Maps/_Goobstation/kettle.yml
+  randomRotation: false
   minPlayers: 35
   stations:
     Kettle:
